@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop | VoltCart</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="../index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a class="active" href="../shop/index.html">Shop</a></li>
+          <li><a href="../deals.html">Deals</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="../search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="../account/login.html">Login</a><a class="cart-link" href="../cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <p class="breadcrumb"><a href="../index.html">Home</a><span class="sep">&gt;</span>Shop
+      </p>
+      <h1>All Products</h1>
+      <div class="shop-layout">
+        <aside class="filters">
+          <form action="../shop/index.html" method="get">
+            <h3>Filters</h3>
+            <fieldset>
+              <legend>Category</legend>
+              <label>
+                <input type="checkbox" name="category" value="audio"> Audio
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="charging"> Charging
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="computer"> Computer
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="wearables"> Wearables
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="smart-home"> Smart Home
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="phone-gear"> Phone Gear
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="gaming"> Gaming
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>Price</legend>
+              <div class="price-range">
+                <input type="number" name="min" placeholder="$0" min="0" aria-label="Min price"><span>to</span>
+                <input type="number" name="max" placeholder="$200" min="0" aria-label="Max price">
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Rating</legend>
+              <label>
+                <input type="checkbox" name="rating" value="4"> 4&#9733; &amp; up
+              </label>
+            </fieldset>
+            <button class="btn btn-small" type="submit">Apply</button>
+          </form>
+          <div class="filter-links">
+            <h3>Browse</h3><a class="active" href="../shop/index.html">All products</a><a href="../shop/category/audio.html">Audio</a><a href="../shop/category/charging.html">Charging</a><a href="../shop/category/computer.html">Computer</a><a href="../shop/category/wearables.html">Wearables</a><a href="../shop/category/smart-home.html">Smart Home</a><a href="../shop/category/phone-gear.html">Phone Gear</a><a href="../shop/category/gaming.html">Gaming</a>
+          </div>
+        </aside>
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <p>Showing 9&ndash;16 of 24 products</p>
+            <label>Sort by:
+              <select name="sort">
+                <option>Featured</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Top Rated</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid">
+            <div class="card"><a class="card-img" href="../products/mechtype-rgb-keyboard.html"><img src="../images/products/mechtype-rgb-keyboard.svg" alt="MechType RGB Keyboard"/><span class="badge">Sale</span></a>
+              <div class="card-body"><a class="card-title" href="../products/mechtype-rgb-keyboard.html">MechType RGB Keyboard</a>
+                <p class="card-meta"><span class="price">$79.99</span><span class="old-price">$99.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (143)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/glidex-wireless-mouse.html"><img src="../images/products/glidex-wireless-mouse.svg" alt="GlideX Wireless Mouse"/></a>
+              <div class="card-body"><a class="card-title" href="../products/glidex-wireless-mouse.html">GlideX Wireless Mouse</a>
+                <p class="card-meta"><span class="price">$24.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (98)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/7-in-1-usb-c-hub.html"><img src="../images/products/7-in-1-usb-c-hub.svg" alt="7-in-1 USB-C Hub"/></a>
+              <div class="card-body"><a class="card-title" href="../products/7-in-1-usb-c-hub.html">7-in-1 USB-C Hub</a>
+                <p class="card-meta"><span class="price">$39.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (65)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/hd-1080p-webcam.html"><img src="../images/products/hd-1080p-webcam.svg" alt="HD 1080p Webcam"/></a>
+              <div class="card-body"><a class="card-title" href="../products/hd-1080p-webcam.html">HD 1080p Webcam</a>
+                <p class="card-meta"><span class="price">$49.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (59)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/laptop-stand-aluminum.html"><img src="../images/products/laptop-stand-aluminum.svg" alt="Laptop Stand (Aluminum)"/></a>
+              <div class="card-body"><a class="card-title" href="../products/laptop-stand-aluminum.html">Laptop Stand (Aluminum)</a>
+                <p class="card-meta"><span class="price">$27.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="muted"> (233)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/1tb-portable-ssd.html"><img src="../images/products/1tb-portable-ssd.svg" alt="1TB Portable SSD"/><span class="badge">Sale</span></a>
+              <div class="card-body"><a class="card-title" href="../products/1tb-portable-ssd.html">1TB Portable SSD</a>
+                <p class="card-meta"><span class="price">$89.99</span><span class="old-price">$109.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="muted"> (176)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/fitpulse-smartwatch.html"><img src="../images/products/fitpulse-smartwatch.svg" alt="FitPulse Smartwatch"/><span class="badge">Sale</span></a>
+              <div class="card-body"><a class="card-title" href="../products/fitpulse-smartwatch.html">FitPulse Smartwatch</a>
+                <p class="card-meta"><span class="price">$99.99</span><span class="old-price">$129.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (151)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../products/stepband-fitness-tracker.html"><img src="../images/products/stepband-fitness-tracker.svg" alt="StepBand Fitness Tracker"/></a>
+              <div class="card-body"><a class="card-title" href="../products/stepband-fitness-tracker.html">StepBand Fitness Tracker</a>
+                <p class="card-meta"><span class="price">$39.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (88)</span>
+                </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+              </div>
+            </div>
+          </div>
+          <nav class="pagination" aria-label="Product pages"><a href="index.html">&laquo; Prev</a><a href="index.html">1</a><span class="current">2</span><a href="page-3.html">3</a><a href="page-3.html">Next &raquo;</a>
+          </nav>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="../faq.html">FAQ</a><a href="../faq.html#shipping">Shipping &amp; Returns</a><a href="../about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="../about.html">About</a><a href="../deals.html">Deals</a><a href="../account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

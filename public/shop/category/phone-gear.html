@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Phone Gear | VoltCart</title>
+    <link rel="stylesheet" href="../../css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="../../index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a class="active" href="../../shop/index.html">Shop</a></li>
+          <li><a href="../../deals.html">Deals</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="../../search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="../../account/login.html">Login</a><a class="cart-link" href="../../cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <p class="breadcrumb"><a href="../../index.html">Home</a><span class="sep">&gt;</span><a href="../../shop/index.html">Shop</a><span class="sep">&gt;</span>Phone Gear
+      </p>
+      <h1>Phone Gear</h1>
+      <div class="shop-layout">
+        <aside class="filters">
+          <form action="../../shop/index.html" method="get">
+            <h3>Filters</h3>
+            <fieldset>
+              <legend>Category</legend>
+              <label>
+                <input type="checkbox" name="category" value="audio"> Audio
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="charging"> Charging
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="computer"> Computer
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="wearables"> Wearables
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="smart-home"> Smart Home
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="phone-gear" checked> Phone Gear
+              </label>
+              <label>
+                <input type="checkbox" name="category" value="gaming"> Gaming
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>Price</legend>
+              <div class="price-range">
+                <input type="number" name="min" placeholder="$0" min="0" aria-label="Min price"><span>to</span>
+                <input type="number" name="max" placeholder="$200" min="0" aria-label="Max price">
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Rating</legend>
+              <label>
+                <input type="checkbox" name="rating" value="4"> 4&#9733; &amp; up
+              </label>
+            </fieldset>
+            <button class="btn btn-small" type="submit">Apply</button>
+          </form>
+          <div class="filter-links">
+            <h3>Browse</h3><a href="../../shop/index.html">All products</a><a href="../../shop/category/audio.html">Audio</a><a href="../../shop/category/charging.html">Charging</a><a href="../../shop/category/computer.html">Computer</a><a href="../../shop/category/wearables.html">Wearables</a><a href="../../shop/category/smart-home.html">Smart Home</a><a class="active" href="../../shop/category/phone-gear.html">Phone Gear</a><a href="../../shop/category/gaming.html">Gaming</a>
+          </div>
+        </aside>
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <p>Showing 1&ndash;3 of 3 products</p>
+            <label>Sort by:
+              <select name="sort">
+                <option>Featured</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Top Rated</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid">
+            <div class="card"><a class="card-img" href="../../products/magsafe-style-phone-case.html"><img src="../../images/products/magsafe-style-phone-case.svg" alt="MagSafe-style Phone Case"/></a>
+              <div class="card-body"><a class="card-title" href="../../products/magsafe-style-phone-case.html">MagSafe-style Phone Case</a>
+                <p class="card-meta"><span class="price">$19.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (164)</span>
+                </p><a class="btn btn-small" href="../../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../../products/tempered-glass-screen-protector.html"><img src="../../images/products/tempered-glass-screen-protector.svg" alt="Tempered Glass Screen Protector"/></a>
+              <div class="card-body"><a class="card-title" href="../../products/tempered-glass-screen-protector.html">Tempered Glass Screen Protector</a>
+                <p class="card-meta"><span class="price">$9.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="muted"> (380)</span>
+                </p><a class="btn btn-small" href="../../cart.html">Add to Cart</a>
+              </div>
+            </div>
+            <div class="card"><a class="card-img" href="../../products/car-phone-mount.html"><img src="../../images/products/car-phone-mount.svg" alt="Car Phone Mount"/></a>
+              <div class="card-body"><a class="card-title" href="../../products/car-phone-mount.html">Car Phone Mount</a>
+                <p class="card-meta"><span class="price">$17.99</span>
+                </p>
+                <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (101)</span>
+                </p><a class="btn btn-small" href="../../cart.html">Add to Cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="../../faq.html">FAQ</a><a href="../../faq.html#shipping">Shipping &amp; Returns</a><a href="../../about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="../../about.html">About</a><a href="../../deals.html">Deals</a><a href="../../account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

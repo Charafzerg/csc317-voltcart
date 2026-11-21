@@ -1,0 +1,45 @@
+mixin stars(n)
+  span.stars(aria-label=n + " out of 5 stars")
+    - for (var i = 1; i <= 5; i++)
+      if i <= n
+        | &#9733;
+      else
+        span.off &#9733;
+
+mixin price(p)
+  span.price $#{p.price.toFixed(2)}
+  if p.oldPrice
+    span.old-price $#{p.oldPrice.toFixed(2)}
+
+mixin productCard(p)
+  .card
+    a.card-img(href=base + "products/" + p.slug + ".html")
+      img(src=base + p.image alt=p.name)
+      if p.oldPrice
+        span.badge Sale
+    .card-body
+      a.card-title(href=base + "products/" + p.slug + ".html")= p.name
+      p.card-meta
+        +price(p)
+      p.card-meta
+        +stars(p.rating)
+        span.muted  (#{p.reviews})
+      a.btn.btn-small(href=base + "cart.html") Add to Cart
+
+mixin productRow(p)
+  .row-item
+    a(href=base + "products/" + p.slug + ".html")
+      img(src=base + p.image alt=p.name)
+    .row-info
+      a.card-title(href=base + "products/" + p.slug + ".html")= p.name
+      p.card-meta
+        +price(p)
+        |  &middot;
+        +stars(p.rating)
+        |  &middot; #{p.categoryName}
+    a.btn.btn-small(href=base + "cart.html") Add to Cart
+
+mixin categoryButtons()
+  .category-list
+    each c in categories
+      a.category-btn(href=base + "shop/category/" + c.slug + ".html")= c.name

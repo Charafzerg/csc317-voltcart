@@ -1,0 +1,39 @@
+extends ../layout
+
+block content
+  h1 Your Cart (#{cartItems.length} items)
+
+  .two-col
+    .cart-items
+      each item in cartItems
+        .cart-row
+          img(src=base + item.image alt=item.name)
+          .row-info
+            a.card-title(href=base + "products/" + item.slug + ".html")= item.name
+            p $#{item.price.toFixed(2)}
+          label.qty Qty
+            input(type="number" value="1" min="1" max="10")
+          a.remove(href=base + "cart.html") Remove
+      a.back-link(href=base + "shop/index.html") &larr; Continue Shopping
+
+    aside.summary
+      h3 Order Summary
+      table
+        tr
+          td Subtotal
+          td $#{totals.subtotal}
+        tr
+          td Shipping
+          td FREE
+        tr
+          td Tax
+          td $#{totals.tax}
+        tr.total
+          td Total
+          td $#{totals.total}
+      form.promo(action="#")
+        label(for="promo") Promo code
+        .inline-form
+          input#promo(type="text" name="promo" placeholder="e.g. STUDENT10")
+          button.btn.btn-small(type="submit") Apply
+      a.btn.btn-volt.full(href=base + "checkout.html") Proceed to Checkout

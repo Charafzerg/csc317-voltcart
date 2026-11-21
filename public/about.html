@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us | VoltCart</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop/index.html">Shop</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="account/login.html">Login</a><a class="cart-link" href="cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="about-banner">
+        <h1>About VoltCart</h1>
+        <p>Good tech, fair prices, made by students for students.</p>
+      </section>
+      <div class="two-col even">
+        <div class="box">
+          <h2>Our Story</h2>
+          <p>VoltCart was started by a team of SFSU students who wanted cheap, good tech for students. We test what we sell and only keep products we would use ourselves.</p>
+        </div>
+        <div class="box">
+          <h2>Our Mission</h2>
+          <p>Make quality tech gadgets affordable and easy to buy, with fast shipping and friendly support.</p>
+        </div>
+      </div>
+      <section>
+        <h2>Meet the Team</h2>
+        <div class="team-grid">
+          <div class="team-card"><img src="images/team/member-1.svg" alt="Elmahdi Zergoune">
+            <h3>Elmahdi Zergoune</h3>
+            <p class="muted">Front-end / Pug templates</p>
+          </div>
+          <div class="team-card"><img src="images/team/member-2.svg" alt="Abdul Sameekhan">
+            <h3>Abdul Sameekhan</h3>
+            <p class="muted">Design / CSS</p>
+          </div>
+        </div>
+      </section>
+      <section class="box" id="contact">
+        <h2>Contact Us</h2>
+        <p>support@voltcart.com &middot; San Francisco, CA &middot; (415) 555-0199</p>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <label>Name
+              <input type="text" name="name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+          </div>
+          <label>Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="faq.html">FAQ</a><a href="faq.html#shipping">Shipping &amp; Returns</a><a href="about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="about.html">About</a><a href="deals.html">Deals</a><a href="account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

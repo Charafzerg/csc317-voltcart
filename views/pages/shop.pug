@@ -1,0 +1,68 @@
+extends ../layout
+
+block content
+  p.breadcrumb
+    a(href=base + "index.html") Home
+    span.sep &gt;
+    if currentCategory
+      a(href=base + "shop/index.html") Shop
+      span.sep &gt;
+      | #{currentCategory.name}
+    else
+      | Shop
+
+  h1= heading
+
+  .shop-layout
+    aside.filters
+      form(action=base + "shop/index.html" method="get")
+        h3 Filters
+        fieldset
+          legend Category
+          each c in categories
+            label
+              input(type="checkbox" name="category" value=c.slug checked=(currentCategory && currentCategory.slug === c.slug))
+              |  #{c.name}
+        fieldset
+          legend Price
+          .price-range
+            input(type="number" name="min" placeholder="$0" min="0" aria-label="Min price")
+            span to
+            input(type="number" name="max" placeholder="$200" min="0" aria-label="Max price")
+        fieldset
+          legend Rating
+          label
+            input(type="checkbox" name="rating" value="4")
+            |  4&#9733; &amp; up
+        button.btn.btn-small(type="submit") Apply
+
+      .filter-links
+        h3 Browse
+        a(href=base + "shop/index.html" class=!currentCategory ? 'active' : '') All products
+        each c in categories
+          a(href=base + "shop/category/" + c.slug + ".html" class=(currentCategory && currentCategory.slug === c.slug) ? 'active' : '')= c.name
+
+    .shop-main
+      .shop-toolbar
+        p Showing #{from}&ndash;#{to} of #{total} products
+        label Sort by:
+          select(name="sort")
+            option Featured
+            option Price: Low to High
+            option Price: High to Low
+            option Top Rated
+      .grid
+        each p in items
+          +productCard(p)
+
+      if pages > 1
+        nav.pagination(aria-label="Product pages")
+          if page > 1
+            a(href=pageLink(page - 1)) &laquo; Prev
+          - for (var n = 1; n <= pages; n++)
+            if n === page
+              span.current= n
+            else
+              a(href=pageLink(n))= n
+          if page < pages
+            a(href=pageLink(page + 1)) Next &raquo;

@@ -1,0 +1,76 @@
+extends ../layout
+
+block content
+  .profile-layout
+    aside.profile-side
+      img(src=base + "images/team/member-1.svg" alt="Profile picture")
+      p
+        strong Elmahdi Z.
+      nav
+        a(href="#account") Account Info
+        a(href="#orders") Order History
+        a(href="#addresses") Saved Addresses
+        a(href="#wishlist") Wishlist
+        a(href="#password") Change Password
+        a.logout(href=base + "account/login.html") Log Out
+
+    .profile-main
+      section.box#account
+        .section-head
+          h2 Account Info
+          a.btn.btn-small.btn-outline(href="#") Edit
+        p
+          strong Name:
+          |  Elmahdi Zergoune
+        p
+          strong Email:
+          |  student@example.com
+        p
+          strong Phone:
+          |  (415) 555-0123
+        p
+          strong Member since:
+          |  Nov 2026
+
+      section#orders
+        h2 Order History
+        table.orders
+          thead
+            tr
+              th Order #
+              th Date
+              th Items
+              th Total
+              th Status
+          tbody
+            tr
+              td VC-10234
+              td 11/10/2026
+              td 2
+              td $97.63
+              td: span.status.processing Processing
+            tr
+              td VC-10102
+              td 10/22/2026
+              td 1
+              td $34.99
+              td: span.status.delivered Delivered
+
+      section.box#addresses
+        h2 Saved Addresses
+        p 1600 Holloway Ave, San Francisco, CA 94132
+
+      section#wishlist
+        h2 Wishlist
+        .grid
+          each p in wishlist
+            +productCard(p)
+
+      section.box#password
+        h2 Change Password
+        form.small-form(action="#" method="post")
+          label Current password
+            input(type="password" name="current" required)
+          label New password
+            input(type="password" name="newpass" minlength="8" required)
+          button.btn.btn-small(type="submit") Update Password

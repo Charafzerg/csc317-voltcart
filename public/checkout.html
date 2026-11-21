@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checkout | VoltCart</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop/index.html">Shop</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="account/login.html">Login</a><a class="cart-link" href="cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Checkout</h1>
+      <ol class="steps">
+        <li class="done">1. Shipping</li>
+        <li class="done">2. Payment</li>
+        <li>3. Confirm</li>
+      </ol>
+      <div class="two-col">
+        <form class="checkout-form" action="order-confirmation.html" method="get">
+          <fieldset>
+            <legend>Shipping Address</legend>
+            <label>Full Name
+              <input type="text" name="fullname" required>
+            </label>
+            <label>Address
+              <input type="text" name="address" required>
+            </label>
+            <div class="form-row">
+              <label>City
+                <input type="text" name="city" required>
+              </label>
+              <label>State
+                <input type="text" name="state" maxlength="2" required>
+              </label>
+              <label>ZIP
+                <input type="text" name="zip" pattern="[0-9]{5}" required>
+              </label>
+            </div>
+            <label>Phone
+              <input type="tel" name="phone" required>
+            </label>
+          </fieldset>
+          <fieldset>
+            <legend>Payment (MOCK &ndash; no real charge)</legend>
+            <div class="radio-row">
+              <label>
+                <input type="radio" name="paytype" value="card" checked> Credit/Debit Card
+              </label>
+              <label>
+                <input type="radio" name="paytype" value="paypal"> PayPal (demo)
+              </label>
+            </div>
+            <label>Card Number
+              <input type="text" name="card" placeholder="4242 4242 4242 4242" required>
+            </label>
+            <label>Name on Card
+              <input type="text" name="cardname" required>
+            </label>
+            <div class="form-row">
+              <label>Exp
+                <input type="text" name="exp" placeholder="MM/YY" required>
+              </label>
+              <label>CVV
+                <input type="text" name="cvv" maxlength="4" required>
+              </label>
+            </div>
+            <p class="note">This is a demo. Use test card 4242 4242 4242 4242. Nothing is charged.</p>
+          </fieldset>
+          <button class="btn btn-volt" type="submit">Place Order</button>
+        </form>
+        <aside class="summary">
+          <h3>Order Summary</h3>
+          <table>
+            <tr>
+              <td>AirWave Wireless Earbuds &times;1</td>
+              <td>$59.99</td>
+            </tr>
+            <tr>
+              <td>PowerBank 20,000 mAh &times;1</td>
+              <td>$29.99</td>
+            </tr>
+            <tr>
+              <td>Shipping</td>
+              <td>FREE</td>
+            </tr>
+            <tr>
+              <td>Tax</td>
+              <td>$7.76</td>
+            </tr>
+            <tr class="total">
+              <td>Total</td>
+              <td>$97.74</td>
+            </tr>
+          </table>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="faq.html">FAQ</a><a href="faq.html#shipping">Shipping &amp; Returns</a><a href="about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="about.html">About</a><a href="deals.html">Deals</a><a href="account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

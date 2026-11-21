@@ -1,0 +1,65 @@
+extends ../layout
+
+block content
+  h1 Checkout
+  ol.steps
+    li.done 1. Shipping
+    li.done 2. Payment
+    li 3. Confirm
+
+  .two-col
+    form.checkout-form(action=base + "order-confirmation.html" method="get")
+      fieldset
+        legend Shipping Address
+        label Full Name
+          input(type="text" name="fullname" required)
+        label Address
+          input(type="text" name="address" required)
+        .form-row
+          label City
+            input(type="text" name="city" required)
+          label State
+            input(type="text" name="state" maxlength="2" required)
+          label ZIP
+            input(type="text" name="zip" pattern="[0-9]{5}" required)
+        label Phone
+          input(type="tel" name="phone" required)
+
+      fieldset
+        legend Payment (MOCK &ndash; no real charge)
+        .radio-row
+          label
+            input(type="radio" name="paytype" value="card" checked)
+            |  Credit/Debit Card
+          label
+            input(type="radio" name="paytype" value="paypal")
+            |  PayPal (demo)
+        label Card Number
+          input(type="text" name="card" placeholder="4242 4242 4242 4242" required)
+        label Name on Card
+          input(type="text" name="cardname" required)
+        .form-row
+          label Exp
+            input(type="text" name="exp" placeholder="MM/YY" required)
+          label CVV
+            input(type="text" name="cvv" maxlength="4" required)
+        p.note This is a demo. Use test card 4242 4242 4242 4242. Nothing is charged.
+
+      button.btn.btn-volt(type="submit") Place Order
+
+    aside.summary
+      h3 Order Summary
+      table
+        each item in cartItems
+          tr
+            td #{item.name} &times;1
+            td $#{item.price.toFixed(2)}
+        tr
+          td Shipping
+          td FREE
+        tr
+          td Tax
+          td $#{totals.tax}
+        tr.total
+          td Total
+          td $#{totals.total}

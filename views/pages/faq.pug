@@ -1,0 +1,21 @@
+extends ../layout
+
+block content
+  h1 Frequently Asked Questions
+
+  form.search-big(action=base + "search.html" method="get")
+    input(type="search" name="q" placeholder="Search FAQ..." aria-label="Search FAQ")
+    button.btn(type="submit") Search
+
+  //- details with the same name = only one open at a time (no JS needed)
+  each group in faqs
+    section.faq-group(id=group.id)
+      h2= group.topic
+      each q, i in group.questions
+        details.faq(name="faq" open=(group.id === 'shipping' && i === 0))
+          summary= q.q
+          p= q.a
+
+  .box.help-box
+    p Still need help?
+    a.btn(href=base + "about.html#contact") Contact Support

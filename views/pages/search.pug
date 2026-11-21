@@ -1,0 +1,24 @@
+extends ../layout
+
+block content
+  form.search-big(action=base + "search.html" method="get")
+    input(type="search" name="q" value=query aria-label="Search products")
+    button.btn(type="submit") Search
+
+  .shop-toolbar
+    p #{results.length} results for &ldquo;#{query}&rdquo;
+    label Sort by:
+      select(name="sort")
+        option Relevance
+        option Price: Low to High
+        option Price: High to Low
+
+  .row-list
+    each p in results
+      +productRow(p)
+
+  //- what the page shows when nothing matches
+  .no-results
+    h3 No results example
+    p Sorry, we couldn&rsquo;t find anything for &lsquo;xyz&rsquo;. Try another word or browse categories:
+    +categoryButtons()

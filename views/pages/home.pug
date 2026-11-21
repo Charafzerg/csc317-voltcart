@@ -1,0 +1,41 @@
+extends ../layout
+
+block content
+  section.hero
+    .hero-text
+      p.hero-tag Black Friday Sale
+      h1 Black Friday Tech Deals &ndash; Up to 40% Off
+      p Earbuds, chargers, keyboards and more. Prices made for students.
+      a.btn.btn-volt(href=base + "deals.html") Shop Now
+    .hero-img
+      img(src=base + "images/products/studiomax-over-ear-headphones.svg" alt="StudioMax headphones on sale")
+
+  section
+    h2 Shop by Category
+    +categoryButtons()
+
+  section
+    .section-head
+      h2 Featured Products
+      a(href=base + "shop/index.html") See all products &rarr;
+    .grid
+      each p in featured
+        +productCard(p)
+
+  section.perks
+    .perk
+      strong Free shipping
+      span on orders over $50
+    .perk
+      strong 30-day returns
+      span no questions asked
+    .perk
+      strong Secure checkout
+      span your info stays safe
+
+  section.newsletter
+    form(action="#" method="post")
+      label(for="news-email") Sign up for our newsletter and get deals first:
+      .inline-form
+        input#news-email(type="email" name="email" placeholder="you@email.com" required)
+        button.btn(type="submit") Subscribe

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Profile | VoltCart</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="../index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../shop/index.html">Shop</a></li>
+          <li><a href="../deals.html">Deals</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="../search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="../account/profile.html">My Profile</a><a class="cart-link" href="../cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="profile-layout">
+        <aside class="profile-side"><img src="../images/team/member-1.svg" alt="Profile picture">
+          <p><strong>Elmahdi Z.</strong></p>
+          <nav><a href="#account">Account Info</a><a href="#orders">Order History</a><a href="#addresses">Saved Addresses</a><a href="#wishlist">Wishlist</a><a href="#password">Change Password</a><a class="logout" href="../account/login.html">Log Out</a></nav>
+        </aside>
+        <div class="profile-main">
+          <section class="box" id="account">
+            <div class="section-head">
+              <h2>Account Info</h2><a class="btn btn-small btn-outline" href="#">Edit</a>
+            </div>
+            <p><strong>Name:</strong> Elmahdi Zergoune</p>
+            <p><strong>Email:</strong> student@example.com</p>
+            <p><strong>Phone:</strong> (415) 555-0123</p>
+            <p><strong>Member since:</strong> Nov 2026</p>
+          </section>
+          <section id="orders">
+            <h2>Order History</h2>
+            <table class="orders">
+              <thead>
+                <tr>
+                  <th>Order #</th>
+                  <th>Date</th>
+                  <th>Items</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>VC-10234</td>
+                  <td>11/10/2026</td>
+                  <td>2</td>
+                  <td>$97.63</td>
+                  <td><span class="status processing">Processing</span></td>
+                </tr>
+                <tr>
+                  <td>VC-10102</td>
+                  <td>10/22/2026</td>
+                  <td>1</td>
+                  <td>$34.99</td>
+                  <td><span class="status delivered">Delivered</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+          <section class="box" id="addresses">
+            <h2>Saved Addresses</h2>
+            <p>1600 Holloway Ave, San Francisco, CA 94132</p>
+          </section>
+          <section id="wishlist">
+            <h2>Wishlist</h2>
+            <div class="grid">
+              <div class="card"><a class="card-img" href="../products/studiomax-over-ear-headphones.html"><img src="../images/products/studiomax-over-ear-headphones.svg" alt="StudioMax Over-Ear Headphones"/><span class="badge">Sale</span></a>
+                <div class="card-body"><a class="card-title" href="../products/studiomax-over-ear-headphones.html">StudioMax Over-Ear Headphones</a>
+                  <p class="card-meta"><span class="price">$129.99</span><span class="old-price">$159.99</span>
+                  </p>
+                  <p class="card-meta"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="muted"> (212)</span>
+                  </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+                </div>
+              </div>
+              <div class="card"><a class="card-img" href="../products/fitpulse-smartwatch.html"><img src="../images/products/fitpulse-smartwatch.svg" alt="FitPulse Smartwatch"/><span class="badge">Sale</span></a>
+                <div class="card-body"><a class="card-title" href="../products/fitpulse-smartwatch.html">FitPulse Smartwatch</a>
+                  <p class="card-meta"><span class="price">$99.99</span><span class="old-price">$129.99</span>
+                  </p>
+                  <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (151)</span>
+                  </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+                </div>
+              </div>
+              <div class="card"><a class="card-img" href="../products/1tb-portable-ssd.html"><img src="../images/products/1tb-portable-ssd.svg" alt="1TB Portable SSD"/><span class="badge">Sale</span></a>
+                <div class="card-body"><a class="card-title" href="../products/1tb-portable-ssd.html">1TB Portable SSD</a>
+                  <p class="card-meta"><span class="price">$89.99</span><span class="old-price">$109.99</span>
+                  </p>
+                  <p class="card-meta"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="muted"> (176)</span>
+                  </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+                </div>
+              </div>
+              <div class="card"><a class="card-img" href="../products/propad-wireless-game-controller.html"><img src="../images/products/propad-wireless-game-controller.svg" alt="ProPad Wireless Game Controller"/></a>
+                <div class="card-body"><a class="card-title" href="../products/propad-wireless-game-controller.html">ProPad Wireless Game Controller</a>
+                  <p class="card-meta"><span class="price">$54.99</span>
+                  </p>
+                  <p class="card-meta"><span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span><span class="muted"> (133)</span>
+                  </p><a class="btn btn-small" href="../cart.html">Add to Cart</a>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="box" id="password">
+            <h2>Change Password</h2>
+            <form class="small-form" action="#" method="post">
+              <label>Current password
+                <input type="password" name="current" required>
+              </label>
+              <label>New password
+                <input type="password" name="newpass" minlength="8" required>
+              </label>
+              <button class="btn btn-small" type="submit">Update Password</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="../faq.html">FAQ</a><a href="../faq.html#shipping">Shipping &amp; Returns</a><a href="../about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="../about.html">About</a><a href="../deals.html">Deals</a><a href="../account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

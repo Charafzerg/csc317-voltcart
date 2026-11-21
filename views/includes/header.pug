@@ -1,0 +1,27 @@
+header.site-header
+  nav.navbar
+    a.logo(href=base + "index.html") Volt
+      span Cart
+
+    //- checkbox trick so the mobile menu works without JS
+    input#menu-toggle(type="checkbox")
+    label.menu-btn(for="menu-toggle") Menu
+
+    ul.nav-links
+      li: a(href=base + "index.html" class=active === 'home' ? 'active' : '') Home
+      li: a(href=base + "shop/index.html" class=active === 'shop' ? 'active' : '') Shop
+      li: a(href=base + "deals.html" class=active === 'deals' ? 'active' : '') Deals
+      li: a(href=base + "about.html" class=active === 'about' ? 'active' : '') About
+      li: a(href=base + "faq.html" class=active === 'faq' ? 'active' : '') FAQ
+
+    form.nav-search(action=base + "search.html" method="get")
+      input(type="search" name="q" placeholder="Search gadgets..." aria-label="Search products")
+      button(type="submit") Search
+
+    .nav-right
+      if loggedIn
+        a(href=base + "account/profile.html") My Profile
+      else
+        a(href=base + "account/login.html") Login
+      a.cart-link(href=base + "cart.html") Cart
+        span.cart-count 2

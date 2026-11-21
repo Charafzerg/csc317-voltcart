@@ -1,0 +1,14 @@
+include includes/mixins
+
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title #{title} | VoltCart
+    link(rel="stylesheet" href=base + "css/style.css")
+  body
+    include includes/header
+    main.container
+      block content
+    include includes/footer

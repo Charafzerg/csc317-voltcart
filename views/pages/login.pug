@@ -1,0 +1,37 @@
+extends ../layout
+
+block content
+  .two-col.even
+    form.auth-box(action=base + "account/profile.html" method="get")
+      h2 Login
+      label Email
+        input(type="email" name="email" required)
+      label Password
+        input(type="password" name="password" minlength="8" required)
+      .form-line
+        label.check
+          input(type="checkbox" name="remember")
+          |  Remember me
+        a(href="#") Forgot password?
+      button.btn(type="submit") Log In
+      p.muted Don&rsquo;t have an account? Fill out the form on the right.
+
+    form.auth-box(action=base + "account/profile.html" method="get")
+      h2 Create Account
+      .form-row
+        label First Name
+          input(type="text" name="first" required)
+        label Last Name
+          input(type="text" name="last" required)
+      label Email
+        input(type="email" name="email" required)
+      label Password
+        input(type="password" name="password" minlength="8" required)
+      label Confirm Password
+        input(type="password" name="confirm" minlength="8" required)
+      label.check
+        input(type="checkbox" name="terms" required)
+        |  I agree to the Terms &amp; Privacy Policy
+      button.btn.btn-volt(type="submit") Register
+
+  p.error-msg Example error: &ldquo;Email or password is incorrect.&rdquo; / &ldquo;Passwords do not match.&rdquo;

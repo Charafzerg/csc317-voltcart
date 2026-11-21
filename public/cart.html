@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Cart | VoltCart</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop/index.html">Shop</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="account/login.html">Login</a><a class="cart-link" href="cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Your Cart (2 items)</h1>
+      <div class="two-col">
+        <div class="cart-items">
+          <div class="cart-row"><img src="images/products/airwave-wireless-earbuds.svg" alt="AirWave Wireless Earbuds">
+            <div class="row-info"><a class="card-title" href="products/airwave-wireless-earbuds.html">AirWave Wireless Earbuds</a>
+              <p>$59.99</p>
+            </div>
+            <label class="qty">Qty
+              <input type="number" value="1" min="1" max="10">
+            </label><a class="remove" href="cart.html">Remove</a>
+          </div>
+          <div class="cart-row"><img src="images/products/powerbank-20-000-mah.svg" alt="PowerBank 20,000 mAh">
+            <div class="row-info"><a class="card-title" href="products/powerbank-20-000-mah.html">PowerBank 20,000 mAh</a>
+              <p>$29.99</p>
+            </div>
+            <label class="qty">Qty
+              <input type="number" value="1" min="1" max="10">
+            </label><a class="remove" href="cart.html">Remove</a>
+          </div><a class="back-link" href="shop/index.html">&larr; Continue Shopping</a>
+        </div>
+        <aside class="summary">
+          <h3>Order Summary</h3>
+          <table>
+            <tr>
+              <td>Subtotal</td>
+              <td>$89.98</td>
+            </tr>
+            <tr>
+              <td>Shipping</td>
+              <td>FREE</td>
+            </tr>
+            <tr>
+              <td>Tax</td>
+              <td>$7.76</td>
+            </tr>
+            <tr class="total">
+              <td>Total</td>
+              <td>$97.74</td>
+            </tr>
+          </table>
+          <form class="promo" action="#">
+            <label for="promo">Promo code</label>
+            <div class="inline-form">
+              <input id="promo" type="text" name="promo" placeholder="e.g. STUDENT10">
+              <button class="btn btn-small" type="submit">Apply</button>
+            </div>
+          </form><a class="btn btn-volt full" href="checkout.html">Proceed to Checkout</a>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="faq.html">FAQ</a><a href="faq.html#shipping">Shipping &amp; Returns</a><a href="about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="about.html">About</a><a href="deals.html">Deals</a><a href="account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

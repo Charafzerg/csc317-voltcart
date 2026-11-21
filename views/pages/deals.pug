@@ -1,0 +1,16 @@
+extends ../layout
+
+block content
+  p.breadcrumb
+    a(href=base + "index.html") Home
+    span.sep &gt;
+    | Deals
+
+  .deals-banner
+    h1 Black Friday Deals
+    p Sale prices are good until Dec 1 or while supplies last.
+
+  p #{items.length} products on sale right now
+  .grid
+    each p in items
+      +productCard(p)

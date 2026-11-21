@@ -1,0 +1,22 @@
+extends ../layout
+
+block content
+  ol.steps
+    li.done 1. Shipping
+    li.done 2. Payment
+    li.done 3. Confirm
+
+  .confirm-box
+    h1 Thank you! Your order #VC-10234 was placed.
+    p A confirmation email was sent (mock). Estimated delivery: 3&ndash;5 days.
+    table.simple
+      each item in cartItems
+        tr
+          td= item.name
+          td $#{item.price.toFixed(2)}
+      tr.total
+        td Total paid
+        td $#{totals.total}
+    .btn-row
+      a.btn(href=base + "account/profile.html#orders") View My Orders
+      a.btn.btn-outline(href=base + "shop/index.html") Keep Shopping

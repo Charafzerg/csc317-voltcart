@@ -1,0 +1,80 @@
+extends ../layout
+
+block content
+  p.breadcrumb
+    a(href=base + "index.html") Home
+    span.sep &gt;
+    a(href=base + "shop/category/" + p.category + ".html")= p.categoryName
+    span.sep &gt;
+    | #{p.name}
+
+  section.product-top
+    .gallery
+      img.main-img(src=base + p.image alt=p.name)
+      .thumbs
+        - for (var t = 0; t < 4; t++)
+          img(src=base + p.image alt=p.name + " view " + (t + 1) class=t === 0 ? 'selected' : '')
+
+    .product-info
+      h1= p.name
+      p
+        +stars(p.rating)
+        a.muted(href="#reviews")  (#{p.reviews} reviews)
+      p.big-price
+        +price(p)
+
+      form(action=base + "cart.html" method="get")
+        fieldset.options
+          legend Color:
+          label
+            input(type="radio" name="color" value="black" checked)
+            |  Black
+          label
+            input(type="radio" name="color" value="white")
+            |  White
+          label
+            input(type="radio" name="color" value="blue")
+            |  Blue
+        label.qty Quantity:
+          input(type="number" name="qty" value="1" min="1" max="10")
+        p.stock In stock &ndash; ships in 1&ndash;2 days
+        .btn-row
+          button.btn(type="submit") Add to Cart
+          a.btn.btn-volt(href=base + "checkout.html") Buy Now
+          a.btn.btn-outline(href=base + "account/profile.html#wishlist") Wishlist
+
+      .desc-box
+        h3 Description
+        p= p.desc
+
+  //- tabs with radio buttons (CSS only)
+  section.tabs
+    input#tab-desc(type="radio" name="tabs" checked)
+    label(for="tab-desc") Description
+    input#tab-specs(type="radio" name="tabs")
+    label(for="tab-specs") Specs
+    input#tab-reviews(type="radio" name="tabs")
+    label(for="tab-reviews") Reviews (#{p.reviews})
+
+    .tab-panel.panel-desc
+      p #{p.desc} Comes with a 1-year VoltCart warranty and free returns for 30 days.
+    .tab-panel.panel-specs
+      ul
+        each s in p.specs
+          li= s
+    .tab-panel.panel-reviews#reviews
+      .review
+        +stars(5)
+        p &ldquo;Great for the price, works just like they say.&rdquo; &ndash; Alex
+      .review
+        +stars(4)
+        p &ldquo;Shipping was fast. Battery lasts long.&rdquo; &ndash; Sam
+      .review
+        +stars(4)
+        p &ldquo;Good quality, would buy again.&rdquo; &ndash; Priya
+
+  section
+    h2 You may also like
+    .grid
+      each r in related
+        +productCard(r)

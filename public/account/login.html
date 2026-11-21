@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login / Register | VoltCart</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="../index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../shop/index.html">Shop</a></li>
+          <li><a href="../deals.html">Deals</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="../search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="../account/login.html">Login</a><a class="cart-link" href="../cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="two-col even">
+        <form class="auth-box" action="../account/profile.html" method="get">
+          <h2>Login</h2>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Password
+            <input type="password" name="password" minlength="8" required>
+          </label>
+          <div class="form-line">
+            <label class="check">
+              <input type="checkbox" name="remember"> Remember me
+            </label><a href="#">Forgot password?</a>
+          </div>
+          <button class="btn" type="submit">Log In</button>
+          <p class="muted">Don&rsquo;t have an account? Fill out the form on the right.</p>
+        </form>
+        <form class="auth-box" action="../account/profile.html" method="get">
+          <h2>Create Account</h2>
+          <div class="form-row">
+            <label>First Name
+              <input type="text" name="first" required>
+            </label>
+            <label>Last Name
+              <input type="text" name="last" required>
+            </label>
+          </div>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Password
+            <input type="password" name="password" minlength="8" required>
+          </label>
+          <label>Confirm Password
+            <input type="password" name="confirm" minlength="8" required>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="terms" required> I agree to the Terms &amp; Privacy Policy
+          </label>
+          <button class="btn btn-volt" type="submit">Register</button>
+        </form>
+      </div>
+      <p class="error-msg">Example error: &ldquo;Email or password is incorrect.&rdquo; / &ldquo;Passwords do not match.&rdquo;</p>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="../faq.html">FAQ</a><a href="../faq.html#shipping">Shipping &amp; Returns</a><a href="../about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="../about.html">About</a><a href="../deals.html">Deals</a><a href="../account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

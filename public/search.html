@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search Results | VoltCart</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar"><a class="logo" href="index.html">Volt<span>Cart</span></a>
+        <input id="menu-toggle" type="checkbox">
+        <label class="menu-btn" for="menu-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop/index.html">Shop</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+        <form class="nav-search" action="search.html" method="get">
+          <input type="search" name="q" placeholder="Search gadgets..." aria-label="Search products">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-right"><a href="account/login.html">Login</a><a class="cart-link" href="cart.html">Cart<span class="cart-count">2</span></a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <form class="search-big" action="search.html" method="get">
+        <input type="search" name="q" value="charger" aria-label="Search products">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="shop-toolbar">
+        <p>4 results for &ldquo;charger&rdquo;</p>
+        <label>Sort by:
+          <select name="sort">
+            <option>Relevance</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+        </label>
+      </div>
+      <div class="row-list">
+        <div class="row-item"><a href="products/turbocharge-65w-usb-c-charger.html"><img src="images/products/turbocharge-65w-usb-c-charger.svg" alt="TurboCharge 65W USB-C Charger"/></a>
+          <div class="row-info"><a class="card-title" href="products/turbocharge-65w-usb-c-charger.html">TurboCharge 65W USB-C Charger</a>
+            <p class="card-meta"><span class="price">$34.99</span><span class="old-price">$44.99</span> &middot;<span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> &middot; Charging
+            </p>
+          </div><a class="btn btn-small" href="cart.html">Add to Cart</a>
+        </div>
+        <div class="row-item"><a href="products/powerbank-20-000-mah.html"><img src="images/products/powerbank-20-000-mah.svg" alt="PowerBank 20,000 mAh"/></a>
+          <div class="row-info"><a class="card-title" href="products/powerbank-20-000-mah.html">PowerBank 20,000 mAh</a>
+            <p class="card-meta"><span class="price">$29.99</span> &middot;<span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span> &middot; Charging
+            </p>
+          </div><a class="btn btn-small" href="cart.html">Add to Cart</a>
+        </div>
+        <div class="row-item"><a href="products/3-in-1-wireless-charging-pad.html"><img src="images/products/3-in-1-wireless-charging-pad.svg" alt="3-in-1 Wireless Charging Pad"/></a>
+          <div class="row-info"><a class="card-title" href="products/3-in-1-wireless-charging-pad.html">3-in-1 Wireless Charging Pad</a>
+            <p class="card-meta"><span class="price">$49.99</span> &middot;<span class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<span class="off">&#9733;</span></span> &middot; Charging
+            </p>
+          </div><a class="btn btn-small" href="cart.html">Add to Cart</a>
+        </div>
+        <div class="row-item"><a href="products/braided-usb-c-cable-2-pack.html"><img src="images/products/braided-usb-c-cable-2-pack.svg" alt="Braided USB-C Cable (2-pack)"/></a>
+          <div class="row-info"><a class="card-title" href="products/braided-usb-c-cable-2-pack.html">Braided USB-C Cable (2-pack)</a>
+            <p class="card-meta"><span class="price">$12.99</span> &middot;<span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> &middot; Charging
+            </p>
+          </div><a class="btn btn-small" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+      <div class="no-results">
+        <h3>No results example</h3>
+        <p>Sorry, we couldn&rsquo;t find anything for &lsquo;xyz&rsquo;. Try another word or browse categories:</p>
+        <div class="category-list"><a class="category-btn" href="shop/category/audio.html">Audio</a><a class="category-btn" href="shop/category/charging.html">Charging</a><a class="category-btn" href="shop/category/computer.html">Computer</a><a class="category-btn" href="shop/category/wearables.html">Wearables</a><a class="category-btn" href="shop/category/smart-home.html">Smart Home</a><a class="category-btn" href="shop/category/phone-gear.html">Phone Gear</a><a class="category-btn" href="shop/category/gaming.html">Gaming</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <p class="logo-small">Volt<span>Cart</span></p>
+          <p>Affordable tech for students.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4><a href="faq.html">FAQ</a><a href="faq.html#shipping">Shipping &amp; Returns</a><a href="about.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4><a href="about.html">About</a><a href="deals.html">Deals</a><a href="account/login.html">My Account</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 VoltCart &middot; CSC 317 term project, not a real store</p>
+    </footer>
+  </body>
+</html>

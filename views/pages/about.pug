@@ -1,0 +1,36 @@
+extends ../layout
+
+block content
+  section.about-banner
+    h1 About VoltCart
+    p Good tech, fair prices, made by students for students.
+
+  .two-col.even
+    .box
+      h2 Our Story
+      p VoltCart was started by a team of SFSU students who wanted cheap, good tech for students. We test what we sell and only keep products we would use ourselves.
+    .box
+      h2 Our Mission
+      p Make quality tech gadgets affordable and easy to buy, with fast shipping and friendly support.
+
+  section
+    h2 Meet the Team
+    .team-grid
+      each m, i in team
+        .team-card
+          img(src=base + "images/team/member-" + (i + 1) + ".svg" alt=m.name)
+          h3= m.name
+          p.muted= m.role
+
+  section.box#contact
+    h2 Contact Us
+    p support@voltcart.com &middot; San Francisco, CA &middot; (415) 555-0199
+    form.contact-form(action="#" method="post")
+      .form-row
+        label Name
+          input(type="text" name="name" required)
+        label Email
+          input(type="email" name="email" required)
+      label Message
+        textarea(name="message" rows="4" required)
+      button.btn(type="submit") Send
