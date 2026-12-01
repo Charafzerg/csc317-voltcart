@@ -31,3 +31,8 @@ npm start        # http://localhost:3000
 
 You can also just open `public/index.html` in the browser, all links are relative.
 The only "JS-like" parts (mobile menu, product tabs, FAQ accordion) are done with plain HTML/CSS.
+
+## Team
+
+- Elmahdi Zergoune - Pug templates, page structure
+- Abdul Samee Khan - Design sketches, CSS
